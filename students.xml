@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="students.xsl"?>
+<university_students generated_at="2026-11-23 10:10:41" total_records="5">
+  <student id="1">
+    <register_number>BCA2026001</register_number>
+    <name>Aarav Sharma</name>
+    <course>BCA</course>
+    <semester>Semester 5</semester>
+    <email>aarav.sharma@university.edu</email>
+    <contact_number>9876543210</contact_number>
+    <gender>Male</gender>
+    <date_of_birth>2004-03-15</date_of_birth>
+    <cgpa>8.75</cgpa>
+    <address>124 Academic Enclave, Block A</address>
+  </student>
+  <student id="2">
+    <register_number>BCA2026002</register_number>
+    <name>Priya Patel</name>
+    <course>BCA</course>
+    <semester>Semester 5</semester>
+    <email>priya.patel@university.edu</email>
+    <contact_number>9812345678</contact_number>
+    <gender>Female</gender>
+    <date_of_birth>2004-07-22</date_of_birth>
+    <cgpa>9.20</cgpa>
+    <address>45 Green Park Avenue, North Campus</address>
+  </student>
+  <student id="3">
+    <register_number>BCA2026003</register_number>
+    <name>Rohan Verma</name>
+    <course>BCA</course>
+    <semester>Semester 3</semester>
+    <email>rohan.verma@university.edu</email>
+    <contact_number>9723456789</contact_number>
+    <gender>Male</gender>
+    <date_of_birth>2005-01-10</date_of_birth>
+    <cgpa>7.80</cgpa>
+    <address>88 University Heights, Flat 3B</address>
+  </student>
+  <student id="4">
+    <register_number>BCA2026004</register_number>
+    <name>Ananya Iyer</name>
+    <course>BCA</course>
+    <semester>Semester 1</semester>
+    <email>ananya.iyer@university.edu</email>
+    <contact_number>9634567890</contact_number>
+    <gender>Female</gender>
+    <date_of_birth>2006-09-05</date_of_birth>
+    <cgpa>8.95</cgpa>
+    <address>12 Temple View Lane, South Wing</address>
+  </student>
+  <student id="5">
+    <register_number>BCA2026005</register_number>
+    <name>Vikram Singh</name>
+    <course>BCA</course>
+    <semester>Semester 6</semester>
+    <email>vikram.singh@university.edu</email>
+    <contact_number>9545678901</contact_number>
+    <gender>Male</gender>
+    <date_of_birth>2003-11-30</date_of_birth>
+    <cgpa>8.40</cgpa>
+    <address>67 Cyber City Road, Sector 4</address>
+  </student>
+</university_students>
