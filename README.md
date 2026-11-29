@@ -1,10 +1,3 @@
-# University Student Information and Academic Management System
-
-**Course:** Bachelor of Computer Applications (BCA)  
-**Demonstration Deadline:** 30 November 2026  
-**Total Marks:** 25  
-**Course Outcome:** Develop interactive web applications by integrating front-end and back-end technologies.
-
 | Candidate & Submission Details | Value |
 |---|---|
 | **Student Name** | Dhairya |
@@ -141,15 +134,3 @@ The **University Student Information and Academic Management System** is a compl
      ```
      http://localhost/student_management/students.xml
      ```
-
----
-
-## 📋 Evaluation Scheme (25 Marks) Mapping
-| Sl. No. | Component | Marks | Implemented Features |
-|---|---|---|---|
-| 1 | HTML and CSS | 5 | Responsive UI, semantic HTML5, cards, badges, modal dialogs, CSS grid/flexbox |
-| 2 | PHP Programming | 5 | Modular architecture, PDO prepared statements, session management, input sanitization |
-| 3 | Database (MySQL) | 5 | Relational `users` and `students` tables, indexes, full CRUD operations, `database.sql` |
-| 4 | XML Implementation | 5 | `students.xml`, auto-sync on CRUD, dedicated `xml_records.php` viewer, `students.xsl` |
-| 5 | Viva Voce & Demonstration | 5 | Live working project on XAMPP, sample records pre-seeded, complete `PROJECT_REPORT.docx` |
-| **Total** | | **25** | |
